@@ -12,7 +12,7 @@ const config: CapacitorConfig = {
       universalLink: 'https://your-universal-link.example.com/',
     },
     SplashScreen: {
-      launchAutoHide: false,
+      launchAutoHide: true,
     },
     CapacitorUpdater: {
       appId: 'app.capgo.wechat',
