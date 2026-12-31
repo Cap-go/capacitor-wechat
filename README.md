@@ -1,6 +1,10 @@
-# capacitor-wechat
+# Capacitor WeChat Plugin: Login, Sharing, Pay and Mini-Programs
+
+<a id="capacitor-wechat"></a>
 
 Add WeChat login, sharing, payments and mini-programs to your Capacitor app with the official WeChat Open SDK.
+
+`@capgo/capacitor-wechat` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps. It wraps the official WeChat Open SDK for OAuth login, sharing, WeChat Pay, mini-programs, and invoices; it is not available on web.
 
 <a href="https://capgo.app/?ref=plugin_wechat"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-wechat" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -39,9 +43,13 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/wechat/
+Read the full [Capacitor WeChat plugin documentation](https://capgo.app/docs/plugins/wechat/) and [getting started guide](https://capgo.app/docs/plugins/wechat/getting-started/) on the Capgo docs.
 
-## Compatibility
+<a id="compatibility"></a>
+
+## Capacitor version compatibility
+
+If you are on Capacitor 8, see [Migrating from v8 to v9](#migrating-from-v8-to-v9).
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -53,20 +61,9 @@ The most complete doc is available here: https://capgo.app/docs/plugins/wechat/
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+<a id="install"></a>
 
-v9 of `@capgo/capacitor-wechat` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
-
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-wechat@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Install
+## Install the Capacitor WeChat plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -197,7 +194,24 @@ await CapacitorWechat.initialize({
 });
 ```
 
-## API
+<a id="migrating-from-v8-to-v9"></a>
+
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-wechat` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-wechat@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
+<a id="api"></a>
+
+## Capacitor WeChat plugin API
 
 <docgen-index>
 
